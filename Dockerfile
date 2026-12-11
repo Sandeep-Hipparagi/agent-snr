@@ -38,6 +38,7 @@ LABEL org.opencontainers.image.source="https://github.com/Sandeep-Hipparagi/agen
       org.opencontainers.image.description="L4/L5 Signal Firewall for AI Agents: context compression, loop entropy circuit breaking, attention budgeting, and skip-level routing" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.title="Agent SNR" \
+      org.opencontainers.image.url="https://github.com/Sandeep-Hipparagi/agent-snr" \
       org.opencontainers.image.version="0.1.1"
 
 ENTRYPOINT ["agent-snr"]
